@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+    min-block-size: 100vb;
+    background-image: linear-gradient(
+        to right bottom,
+    rgb(217, 70, 239),
+    rgb(220, 38, 38),
+    rgb(251, 146, 60)
+    );
+}
+.header{
+    background-color:hsl(292deg 84% 5% / 50%)  ;
+}
